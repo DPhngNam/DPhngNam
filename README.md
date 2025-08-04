@@ -3,15 +3,15 @@
 <h1 align="center">Hi 👋, I'm DPhngNam</h1>
 <h3 align="center">A passionate software developer from Vietnam</h3>
 
-- 🔭 I’m currently working on **Foodhub**
+- 🔭 I’m currently working on **HuongQue**
 
-- 🌱 I’m currently learning **ReactJS, ExpressJS, NestJS**
+- 🌱 I’m currently learning **ReactJS, NextJS, Java Spring Boot, NestJS**
 
 - 👯 I’m looking to collaborate on **Machine Learning**
 
 - 🤝 I’m looking for help with **Deep Learning**
 
-- 📫 How to reach me **pnam20010@gmail.com**
+- 📫 How to reach me **pnam3072004@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
